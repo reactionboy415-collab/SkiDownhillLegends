@@ -51,8 +51,8 @@ The green **−0.09** on the right means the training pilot is nine hundredths a
 **In the Windows menu** · Select **Stelvio** for Bormio. The linked course picker shows the current source build. The older Windows preview lists nine courses.
 
 1. Use **Tab** / **Shift+Tab** or **↓** / **↑** to move the white outline. Press **Enter** on the course name to open the [course picker](screenshots/courses.png). Choose **Stelvio** with **↑** / **↓** and confirm with **Enter**.
-2. On **Wetter** (weather), use **←** / **→** to change the setting directly. **F1** opens the controls from the main menu. **Esc** closes the open panel or exits from the main menu. **F11** maximizes or restores the window.
-3. Focus **Abfahrt starten** (start race) and press **Enter** to launch the game.
+2. On **Wetter** (weather), use **←** / **→** to change the setting directly. Select **Sonne** (sun) to enable the reference run. **F1** opens the controls from the main menu. **Esc** closes the open panel or exits from the main menu. **F11** maximizes or restores the window.
+3. Focus **Testfahrt** to watch a reference run or **Abfahrt starten** (start race) to drive yourself, then press **Enter**. Note: **Testfahrt** is only available for **Stelvio** when the weather is set to **Sonne**.
 
 **On the piste** · Press **Enter** again at the gate to start your run. Steer with **A** / **D**. [All race and replay controls](#controls)
 
@@ -142,8 +142,8 @@ Die Bilder zeigen die lokale Entwicklungsversion mit Classic und der Bormio-Kuli
 **Im Windows-Menü** · Wähle **Stelvio** für Bormio. Die verlinkte Streckenauswahl zeigt den aktuellen Entwicklungsstand. Die ältere Windows-Vorschau enthält neun Streckenvarianten.
 
 1. Mit **Tab** / **Umschalt+Tab** oder **↓** / **↑** verschiebst du den weißen Rahmen. Drücke auf dem Streckennamen **Enter**, um die [Streckenauswahl](screenshots/courses.png) zu öffnen. Wähle **Stelvio** mit **↑** / **↓** und bestätige mit **Enter**.
-2. Auf **Wetter** wechselst du mit **←** / **→** direkt die Einstellung. **F1** öffnet im Hauptmenü die Steuerung. **Esc** schließt die offene Ansicht oder beendet im Hauptmenü den Launcher. **F11** wechselt zwischen maximiertem Fenster und normaler Fenstergröße.
-3. Wähle **Abfahrt starten** und drücke **Enter**, um das Spiel zu öffnen.
+2. Auf **Wetter** wechselst du mit **←** / **→** direkt die Einstellung. Wähle **Sonne**, um den Referenzlauf freizuschalten. **F1** öffnet im Hauptmenü die Steuerung. **Esc** schließt die offene Ansicht oder beendet im Hauptmenü den Launcher. **F11** wechselt zwischen maximiertem Fenster und normaler Fenstergröße.
+3. Wähle **Testfahrt**, um einen Referenzlauf anzusehen, oder **Abfahrt starten**, um selbst zu fahren, und drücke **Enter**. Der Button **Testfahrt** ist für **Stelvio** nur bei der Einstellung **Wetter → Sonne** aktiv.
 
 **Auf der Piste** · Drücke am Starttor erneut **Enter**. Lenke mit **A/D**, geh mit **W** in die Hocke und bremse mit **S**. Mit **V** siehst du deinen Lauf noch einmal. Wechsle mit **C** die Kamera und prüfe mit **Y** in Zeitlupe, wo du Tempo verloren hast.
 
